@@ -1,19 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <rect width="128" height="128" rx="32" fill="#f7f1e9" />
-  <circle cx="64" cy="64" r="46" fill="#f0dfe4" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#f7f1e9" />
+  <circle cx="256" cy="256" r="196" fill="#f0dfe4" />
+  <circle cx="256" cy="256" r="164" fill="#fcf9f4" stroke="#a83f53" stroke-opacity="0.16" stroke-width="4" />
+  <!-- Warm Sage Aura Petals -->
   <path
-    d="M64 26c9 14 14 25 14 36 0 10-6 18-14 22-8-4-14-12-14-22 0-11 5-22 14-36Z"
-    fill="#a83f53"
-  />
-  <path
-    d="M64 48c-12 4-24 14-28 28 11 4 21 2 28-4 7 6 17 8 28 4-4-14-16-24-28-28Z"
-    fill="#a83f53"
-    fill-opacity="0.72"
-  />
-  <path
-    d="M36 90c9 8 18 11 28 11s19-3 28-11"
+    d="M256 184c-54 18-104 62-122 120 46 18 92 10 122-16 30 26 76 34 122 16-18-58-68-102-122-120Z"
+    fill="#dde8dc"
     stroke="#292321"
-    stroke-width="4"
+    stroke-width="10"
+    stroke-linejoin="round"
+  />
+  <!-- Central Lotus / Diya Flame -->
+  <path
+    d="M256 106c40 58 60 104 60 150 0 42-26 74-60 90-34-16-60-48-60-90 0-46 20-92 60-150Z"
+    fill="#a83f53"
+  />
+  <!-- Inner Soft Cream Glow -->
+  <path
+    d="M256 186c16 24 24 44 24 64 0 18-10 32-24 40-14-8-24-22-24-40 0-20 8-40 24-64Z"
+    fill="#fcf9f4"
+  />
+  <!-- Gentle Care Hands / Bowl Arc -->
+  <path
+    d="M144 358c34 32 72 46 112 46s78-14 112-46"
+    stroke="#292321"
+    stroke-width="14"
     stroke-linecap="round"
   />
 </svg>
